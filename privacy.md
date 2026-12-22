@@ -7,14 +7,14 @@ permalink: /privacy/
 
 # Clickstep 隱私權政策
 
-生效日期：2026 年 10 月 12 日
+生效日期：2026 年 12 月 22 日
 
 Clickstep（以下稱「本 App」）由 brianhsux 開發。本政策說明本 App 如何處理你的資料。
 
 ## 摘要
 
 - 本 App **不蒐集、不上傳、也不分享**任何個人資料。
-- 本 App **沒有申請網路權限**，技術上無法把任何資料傳出你的手機。
+- 本 App **沒有申請網路權限**，技術上無法自己把任何資料傳出你的手機。只有你主動匯出、分享流程或寄信給我們時，資料才會經由你選的 App 離開手機。
 - 沒有帳號、廣告、數據分析或第三方追蹤工具。
 
 ## 本 App 存取哪些資料、用來做什麼
@@ -41,6 +41,20 @@ Clickstep（以下稱「本 App」）由 brianhsux 開發。本政策說明本 A
 ### 匯出與匯入
 
 你可以在 App 裡把資料匯出成一個 zip 檔，存放位置由你在系統視窗中選擇（例如手機的下載資料夾或你的雲端硬碟）。匯出與匯入都只在你操作時進行，開發者無法取得這些檔案。
+
+### 分享流程
+
+你可以把單一流程分享給別人。本 App 會把這個流程（名稱、步驟的位置與設定），以及它用到的畫面設定和範本小圖，打包成一個 zip 檔，再交給你在系統分享視窗中選擇的 App 傳送。範本小圖是你從螢幕上框選下來的，分享前請確認裡面沒有不想讓別人看到的內容。
+
+分享只在你操作時進行，開發者無法取得這些檔案。檔案傳出去之後，適用你選擇的 App 的隱私權政策。
+打包時產生的檔案會暫時放在本 App 的快取中，一小時前的舊檔會在你下次分享時清除。
+
+你也可以用本 App 打開別人分享的檔案。檔案只在手機上讀取，你確認後才會加入。
+
+### 回報問題
+
+選單中的「回報問題」會打開你手機上的郵件 App，並預先填好收件人、本 App 的版本、手機廠牌與型號、Android 版本和語言。你可以在寄出前查看、修改或刪除這些內容，按下寄出後我們才會收到。
+我們只會用你的來信（包括你的電子郵件地址）來回覆和處理問題，不會提供給其他人。想刪除來信，可以寄信告訴我們。
 
 ### Android 系統備份
 
@@ -74,14 +88,14 @@ Clickstep Pro 的訂閱與一次買斷都由 **Google Play** 處理，付款資�
 
 # Clickstep Privacy Policy
 
-Effective date: October 12, 2026
+Effective date: December 22, 2026
 
 Clickstep ("the app") is developed by brianhsux. This policy explains how the app handles your data.
 
 ## Summary
 
 - The app **does not collect, upload, or share** any personal data.
-- The app **does not request the Internet permission**, so it cannot send any data off your device.
+- The app **does not request the Internet permission**, so it cannot send any data off your device on its own. Data leaves your device only when you choose to export it, share a flow, or email us, through an app you pick.
 - There are no accounts, ads, analytics, or third-party trackers.
 
 ## What the app accesses and why
@@ -108,6 +122,20 @@ Only the app can read this data. It is deleted when you uninstall the app.
 ### Export and import
 
 You can export your data as a zip file from within the app and choose where to save it (for example, your device's Downloads folder or your own cloud drive). Export and import only happen when you choose to, and the developer cannot access these files.
+
+### Sharing a flow
+
+You can share a single flow with someone else. The app packs that flow (its name and the positions and settings of its steps), along with the screen settings and template images it uses, into a zip file and hands it to the app you pick in the system share sheet. Template images are regions you captured from your screen, so check that they don't show anything you'd rather keep private before sharing.
+
+Sharing only happens when you choose to, and the developer cannot access these files. Once a file is sent, the privacy policy of the app you picked applies.
+The packed file is kept temporarily in the app's cache; files more than an hour old are removed the next time you share.
+
+You can also open a file someone shared with you. It is read only on your device and added only after you confirm.
+
+### Reporting a problem
+
+"Report a problem" in the menu opens the email app on your device with our address, the app version, your phone's brand and model, the Android version, and the language filled in. You can review, change, or delete any of this before sending, and we receive it only after you tap send.
+We use your message (including your email address) only to reply and to deal with the problem, and do not pass it on to anyone else. You can email us to ask for your message to be deleted.
 
 ### Android system backup
 
